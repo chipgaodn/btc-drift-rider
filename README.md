@@ -1,6 +1,10 @@
 # Drift Rider — a BTC scalp bot for make.fun
 
-Entry for make.fun's "BTC scalp race on 1-minute bars"
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/chipgaodn/btc-drift-rider/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/chipgaodn/btc-drift-rider/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+
+Entry for make.fun's ["BTC scalp race on 1-minute bars"](https://make.fun/bounty/btc-race-4h-20261201-1000)
 (`btc-race-4h-20261201-1000`): a bot that trades Coinbase Wrapped BTC
 (cbBTC) against USDC, one closed 1-minute bar at a time, on a replay of
 on-chain Orca prices. $1,000 of paper money, long only, no leverage.
